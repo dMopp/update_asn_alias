@@ -3,6 +3,8 @@
 
 # update_asn_alias for OPNsense (ASN/IP/Network Routing)
 
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/zHqg7uDzJZ)
+
 This setup allows you to route traffic for specific Autonomous Systems (ASNs), specific IPs **or networks** through a (WireGuard) tunnel on OPNsense.
 
 ---
